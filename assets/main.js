@@ -148,7 +148,7 @@
 
   /* ---------- formularios → Formspree ---------- */
   /* ---------- formularios → Formspree ---------- */
-  var FALLO = t("No se ha podido enviar. Llámanos al 674 708 456 o escríbenos por WhatsApp.", "We could not send your request. Call us on +34 674 708 456 or message us on WhatsApp.");
+  var FALLO = t("No se ha podido enviar. Llámanos al 657 428 861 o escríbenos por WhatsApp.", "We could not send your request. Call us on +34 657 428 861 or message us on WhatsApp.");
   function readPdf(file) {
     return new Promise(function (resolve, reject) {
       if (!file) return resolve(null);
